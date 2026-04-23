@@ -1,10 +1,3 @@
----
-Powershell: "[[Espressif|Espressif]]"
-tags:
-    - esp
-    - esp-idf
----
-
 # ESP-IDF 新建组件
 
 > 组件可以通过**命令行**或者**VSCode**插件两种方式**创建**，下面分别介绍两种方式的步骤
@@ -16,9 +9,8 @@ tags:
 ## 直接验证
 
 ### 下载工程
-- [ ] 等待上传至github
 ```sh
-git clone 
+git clone https://github.com/Orionxer/hello_components
 ```
 
 ### 验证步骤
@@ -59,21 +51,21 @@ cd ..
 ```
 ### 查看根目录结构
 ```sh
-lsd --tree
+tree
 ```
 ### 根目录结构如下
 ```sh
- .
-├──  CMakeLists.txt
-├──  components
-│   └──  my_component
-│       ├──  CMakeLists.txt
-│       ├──  include
-│       │   └──  my_component.h
-│       └──  my_component.c
-└──  main
-    ├──  CMakeLists.txt
-    └──  hello_components.c
+.
+├── CMakeLists.txt
+├── components
+│   └── my_component
+│       ├── CMakeLists.txt
+│       ├── include
+│       │   └── my_component.h
+│       └── my_component.c
+└── main
+    ├── CMakeLists.txt
+    └── hello_components.c
 ```
 
 ## VSCode插件新建组件
